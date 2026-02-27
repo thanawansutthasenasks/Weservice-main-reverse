@@ -1,0 +1,54 @@
+
+/*@media (width > 500) {
+    .wrap-login100 {
+        max-width: 500px;
+        width: 100%;
+        border-radius: 10px;
+        border-style: solid;
+    }
+}
+
+@media (width < 500) {
+    .wrap-login100 {
+        max-width: 500px;
+        width: 100%;
+        border-radius: 10px;
+        border-style: none;
+    }
+}*/
+
+.login100-form-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.wrap-login100 {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+    border-style: solid;
+    background-color:white;
+}
+.lineloginbtn {
+    border-radius: 25px;
+    color: white;
+    border-color: white;
+}
+
+.loginbtn {
+    border-radius: 25px;
+    color: black;
+    border-color: black;
+}
+body {
+    color: white;
+    /*background: linear-gradient(123deg, rgba(168, 3, 3, 1) 0%, rgba(199, 193, 87, 1) 80%, rgba(106, 237, 83, 1) 100%);*/
+    background-color: brown;
+}
+.login-language {
+    border-radius: 25px;
+}
+.text-login {
+    color: black;
+}

@@ -1,0 +1,130 @@
+
+@media (width > 371) {
+    img.logo_brand {
+        width: 100px;
+        height: 100px;
+    }
+}
+@media (width < 371) {
+    img.logo_brand {
+        width: 60px;
+        height: 60px;
+    }
+}
+div.scrollmenu {
+    overflow: auto;
+    white-space: nowrap;
+}
+
+    div.scrollmenu a {
+        display: inline-block;
+        color: black;
+        text-align: center;
+        padding: 14px;
+        text-decoration: none;
+    }
+
+        div.scrollmenu a:hover {
+            /*background-color: #777;*/
+        }
+
+.circle {
+    background-color:lightgreen;
+    border: 1px solid #fff;
+    height: 25px;
+    border-radius: 50%;
+    
+    width: 25px;
+    padding-left: 6px;
+}
+.product-image-wrapper {
+    position: relative; /* ตั้งเป็นจุดอ้างอิงให้ป้ายจำนวน */
+}
+.circleQTY {
+    position: absolute; /* ทำให้ลอยทับรูปภาพได้ */
+    top: 10px; /* ระยะห่างจากขอบบน */
+    right: 10px; /* ระยะห่างจากขอบขวา */
+    background-color: #E53935; /* สีแดงสด */
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%; /* ทำให้เป็นวงกลม */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    border: 2px solid white; /* เพิ่มขอบสีขาวให้ดูเด่นขึ้น */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+
+.scrollable-modal {
+    height: 400px;
+    overflow-y: scroll;
+}
+.scrollable-modaldetail {
+    height: 400px;
+    overflow-y: scroll;
+}
+.scrollable-modaldetailbill {
+    height:55vh;
+    overflow-y: scroll;
+}
+.scrollable-tblcart {
+    height: 520px;
+    overflow-y: scroll;
+}
+
+button.shake {
+    animation: shakeCart .4s ease-in-out forwards;
+}
+
+@media (width < 1200px) {
+    .flying-cart {
+        position: center;
+        font-size: 24px;
+        transition: transform 1s ease-in-out, opacity 1s;
+        opacity: 1;
+    }
+    .scrollable-div {
+        height: 100%;
+        overflow-y: scroll;
+    }
+}
+
+@media (width > 1200px) {
+    .flying-cart {
+        display: none;
+    }
+    .scrollable-div {
+        height: 800px;
+        overflow-y: scroll;
+    }
+}
+@keyframes shakeCart {
+    25% {
+        transform: translateX(10px)
+    }
+
+    50% {
+        transform: translateX(-10px);
+    }
+
+    75% {
+        transform: translateX(6px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+a.disabled {
+    /*cursor: pointer;
+ 
+    opacity: 0.5;*/
+    pointer-events: none;
+}
+
+

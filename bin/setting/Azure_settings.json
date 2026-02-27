@@ -1,0 +1,9 @@
+{
+  "AzureAd": {
+    "Instance": "https://login.microsoftonline.com/",
+    "TenantId": "XXX",
+    "ClientId": "XXX", 
+    "RedirectUri": "https://localhost:44375/Login/getMicrosoftuserdata/",
+    "ClientSecret": "XXX"
+  }
+}

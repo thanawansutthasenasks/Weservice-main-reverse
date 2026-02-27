@@ -1,0 +1,103 @@
+
+.BBQ {
+    
+    background-color: rgba(176, 0, 0, 1) ;
+    color: white;
+}
+.BGBG {
+    background-color: burlywood;
+    color: black;
+}
+.KING-SUKI {
+    background-color: rgb(255, 99, 71);
+    color: white;
+}
+.WWC {
+    background-color: rgba(16, 255, 154, 1);
+    color: white;
+}
+.WGG {
+
+    background-color: rgb(255, 165, 0);
+    color: white;
+}
+.pic-customer {
+    border-radius: 50px;
+}
+
+
+.FocusBBQ {
+    border-style: solid;
+    border-color: rgba(176, 0, 0, 1);
+    cursor: pointer;
+}
+.FocusBGBG {
+    border-style: solid;
+    border-color: burlywood;
+    cursor: pointer;
+}
+.FocusKING-SUKI {
+    border-style: solid;
+    border-color: rgb(255, 99, 71);
+    cursor: pointer;
+}
+.FocusWWC {
+    border-style: solid;
+    border-color: rgba(16, 255, 154, 1);
+    cursor: pointer;
+}
+.FocusWGG {
+    border-style: solid;
+    border-color: rgb(255, 165, 0);
+    cursor: pointer;
+}
+
+.UNFocus {
+  
+    cursor: pointer;
+}
+
+.circle-bbq {
+    background-color: orange;
+    border: 1px solid #fff;
+    height: 25px;
+    border-radius: 50%;
+    width: 25px;
+    color: black;
+}
+.circle-other {
+    background-color: red;
+    border: 1px solid #fff;
+    height: 25px;
+    border-radius: 50%;
+    width: 25px;
+    color: white;
+}
+
+.custom-select {
+    appearance: none;
+    padding: 12%;
+    padding-right: 40PX;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='white' class='bi bi-chevron-down' viewBox='0 0 16 16'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    margin-right: 10px;
+    border: none;
+    height: 49px;
+}
+
+.groupnav-bbq {
+    position: fixed;
+    background-color: white;
+    z-index: 2;
+    top: 48px;
+}
+.groupnav-bgbg {
+    position: fixed;
+    background-color: white;
+    z-index: 2;
+    top: 69px;
+}
+
+
+
